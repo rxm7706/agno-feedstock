@@ -1,15 +1,16 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
 schema_version: 1
 
 context:
-  version: "2.6.22"
+  version: "3.3.2"
 
 package:
   name: agno
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/a/agno/agno-${{ version }}.tar.gz
-  sha256: 05ed663db2ee360454eb410560491eae57c32d0b1a4b309e38a120c8500d5635
+  url: https://files.pythonhosted.org/packages/source/a/agno/agno-${{ version }}.tar.gz
+  sha256: f659e716af8acb85a2fdd9b47cac38315799302be0fa0110b605c8fb569f4ac2
 
 build:
   number: 0
